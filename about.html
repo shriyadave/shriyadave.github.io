@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Learn more about Shriya Dave, her education, interests and career goals.">
+<title>About | Shriya Dave</title>
+<script>
+/* Prepare the arriving page before the first paint to prevent a flash. */
+try {
+  const key = 'portfolio-page-motion-v2', state = JSON.parse(sessionStorage.getItem(key) || 'null');
+  if (state) {
+    sessionStorage.removeItem(key);
+    const pageName = path => ((path.replace(/\/+$|\.html$/g, '').split('/').pop() || 'index') + '.html');
+    if (pageName(state.path) === pageName(location.pathname) && Date.now()-state.created < 12000 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('page-arriving');
+      if (state.back) document.documentElement.classList.add('page-motion-back');
+    }
+  }
+} catch {}
+</script>
+<script src="theme.js?v=personal44"></script>
+<link rel="stylesheet" href="portfolio.css?v=personal44">
+<link rel="stylesheet" href="shriya-personal-40.css">
+</head>
+<body class="portfolio-page page-about">
+<a href="#main" class="skip">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html?v=personal48" aria-label="Shriya Dave home">Shriya<span>.</span></a>
+    <nav id="navigation" aria-label="Main navigation"><a href="index.html?v=personal48">Home</a><a href="about.html?v=personal48" aria-current="page">About</a><a href="projects.html?v=personal48">Projects</a><a href="experience.html?v=personal48">Experience</a><a href="gallery.html?v=personal48">Gallery</a><a href="connect.html?v=personal48" class="nav-cta">Connect</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span aria-hidden="true">☾</span></button>
+  </div>
+</header>
+<main id="main">
+<section id="about" class="about-section">
+  <div class="section-shell section-title about-title"><div><h2 role="heading" aria-level="1">A little about me.</h2></div></div>
+  <div class="profile-stage"><div class="section-shell profile-layout">
+    <figure class="profile-feature">
+      <img src="assets/shriya-portrait.webp" width="600" height="620" alt="Professional portrait of Shriya Dave wearing a maroon top" loading="eager" fetchpriority="high" decoding="async">
+      <figcaption>
+        <strong>McMaster University</strong>
+        <span>Honors Bachelor of Arts, Political Science</span>
+        <span>Hamilton, Ontario · Expected graduation November 2027</span>
+      </figcaption>
+    </figure>
+    <div class="profile-copy"><h3>What I’m interested in</h3>
+      <p>At McMaster, I’ve become especially curious about how our laws and political institutions shape everyday life. I enjoy learning about the reasoning behind public decisions and the experiences of the people they affect.</p>
+      <p>I’ve taken that curiosity outside the classroom through legislative research, political canvassing, election administration, and student advocacy. These experiences taught me how much there is to learn from listening to others.</p>
+      <p><a href="interests.html?v=personal48" class="hobby-link">My life beyond work and the classroom</a></p>
+      <div class="interest-list" aria-label="Research and career interests"><span>Constitutional law</span><span>Legislative research</span><span>Public policy</span><span>Human rights</span><span>Civic engagement</span></div>
+    </div>
+  </div></div>
+</section>
+</main>
+<footer><div class="section-shell footer-inner"><a href="index.html?v=personal48" class="footer-brand">Shriya Dave</a><span>McMaster University · Hamilton, ON</span><a href="#main">Back to top</a></div></footer>
+
+<script src="portfolio-motion.js?v=personal44" defer></script>
+<script src="portfolio-transitions.js?v=personal44" defer></script>
+</body>
+</html>

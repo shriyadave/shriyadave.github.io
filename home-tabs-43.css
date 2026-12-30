@@ -1,0 +1,6 @@
+/* Use the same restrained tab labels on the homepage and inner pages. */
+.home-nav-list{display:flex;flex-wrap:wrap;align-items:center;gap:5px 27px;max-width:100%}
+.home-nav-list a{display:inline-flex;align-items:center;min-height:36px;padding:4px 0;white-space:nowrap}
+.home-nav-list a[aria-current=page]{font-weight:600}
+.home-bio a.school-link,.home-bio a.school-link:hover,.home-bio a.school-link:focus-visible{text-decoration:none}
+@media(max-width:700px){.home-nav-list{gap:3px 18px}.home-nav-list a{min-height:42px}}

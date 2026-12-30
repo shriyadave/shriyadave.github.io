@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Contact Shriya Dave.">
+<title>Connect | Shriya Dave</title>
+<script>
+/* Prepare the arriving page before the first paint to prevent a flash. */
+try {
+  const key = 'portfolio-page-motion-v2', state = JSON.parse(sessionStorage.getItem(key) || 'null');
+  if (state) {
+    sessionStorage.removeItem(key);
+    const pageName = path => ((path.replace(/\/+$|\.html$/g, '').split('/').pop() || 'index') + '.html');
+    if (pageName(state.path) === pageName(location.pathname) && Date.now()-state.created < 12000 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('page-arriving');
+      if (state.back) document.documentElement.classList.add('page-motion-back');
+    }
+  }
+} catch {}
+</script>
+<script src="theme.js?v=personal44"></script>
+<link rel="stylesheet" href="portfolio.css?v=personal44">
+<link rel="stylesheet" href="shriya-personal-40.css">
+</head>
+<body class="portfolio-page page-connect">
+<a href="#main" class="skip">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html?v=personal48" aria-label="Shriya Dave home">Shriya<span>.</span></a>
+    <nav id="navigation" aria-label="Main navigation"><a href="index.html?v=personal48">Home</a><a href="about.html?v=personal48">About</a><a href="projects.html?v=personal48">Projects</a><a href="experience.html?v=personal48">Experience</a><a href="gallery.html?v=personal48">Gallery</a><a href="connect.html?v=personal48" class="nav-cta" aria-current="page">Connect</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span aria-hidden="true">☾</span></button>
+  </div>
+</header>
+<main id="main">
+<section id="connect" class="connect-section">
+  <div class="section-shell section-title connect-title"><h2 role="heading" aria-level="1">Connect with me</h2><p class="connect-meta">Hamilton, Ontario · McMaster University</p></div>
+    <div class="contact-stage"><div class="section-shell connect-layout"><div class="contact-intro"><h3>Let’s get in touch.</h3><p>For opportunities, professional conversations, or questions about my work, you’re welcome to reach out.</p><a class="button" href="mailto:shriyadave23@gmail.com">Send me an email</a></div>
+    <div class="contact-card">
+      <dl class="contact-list">
+        <div><dt>Phone</dt><dd><a href="tel:+14372650233">(+1) 437-265-0233</a></dd></div>
+        <div><dt>Personal email</dt><dd><a href="mailto:shriyadave23@gmail.com">shriyadave23@gmail.com</a><button class="copy-contact" type="button" data-copy="shriyadave23@gmail.com" aria-label="Copy shriyadave23@gmail.com">Copy</button></dd></div>
+        <div><dt>University email</dt><dd><a href="mailto:daves12@mcmaster.ca">daves12@mcmaster.ca</a><button class="copy-contact" type="button" data-copy="daves12@mcmaster.ca" aria-label="Copy daves12@mcmaster.ca">Copy</button></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/shriyadave" target="_blank" rel="noopener noreferrer">linkedin.com/in/shriyadave</a></dd></div>
+      </dl><p id="copy-status" class="copy-status" aria-live="polite"></p>
+    </div>
+  </div></div>
+</section>
+</main>
+<footer><div class="section-shell footer-inner"><a href="index.html?v=personal48" class="footer-brand">Shriya Dave</a><span>McMaster University · Hamilton, ON</span><a href="#main">Back to top</a></div></footer>
+
+<script src="portfolio-interaction.js?v=personal44" defer></script>
+<script src="portfolio-motion.js?v=personal44" defer></script>
+<script src="portfolio-transitions.js?v=personal44" defer></script>
+</body>
+</html>

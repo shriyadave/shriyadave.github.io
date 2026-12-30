@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Shriya Dave, Honors Political Science student at McMaster University. Explore her work in policy research, legal studies, civic engagement and student leadership.">
+<title>Shriya Dave | Career Portfolio</title>
+<script>
+/* Prepare the arriving page before the first paint to prevent a flash. */
+try {
+  const key = 'portfolio-page-motion-v2', state = JSON.parse(sessionStorage.getItem(key) || 'null');
+  if (state) {
+    sessionStorage.removeItem(key);
+    const pageName = path => ((path.replace(/\/+$|\.html$/g, '').split('/').pop() || 'index') + '.html');
+    if (pageName(state.path) === pageName(location.pathname) && Date.now()-state.created < 12000 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('page-arriving');
+      if (state.back) document.documentElement.classList.add('page-motion-back');
+    }
+  }
+} catch {}
+</script>
+<script src="theme.js?v=personal44"></script>
+<link rel="stylesheet" href="portfolio.css?v=personal44">
+<link rel="stylesheet" href="shriya-personal-40.css">
+<link rel="stylesheet" href="home-motion-42.css">
+<link rel="stylesheet" href="home-tabs-44.css">
+<script>const legacy={about:'about.html?v=personal48',projects:'projects.html?v=personal48',experience:'experience.html?v=personal48',events:'gallery.html?v=personal48',connect:'connect.html?v=personal48',canvassing:'gallery.html?v=personal48#canvassing','young-liberals':'gallery.html?v=personal48#young-liberals'};const destination=legacy[location.hash.slice(1)];if(typeof destination==='string')location.replace(destination);</script>
+</head>
+<body class="portfolio-page page-home">
+<a href="#main" class="skip">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span aria-hidden="true">☾</span></button>
+  </div>
+</header>
+<main id="main">
+  <div class="section-shell home-content">
+    <section id="home" class="home-intro">
+      <h1 aria-label="Shriya Dave">Shriya <button class="emoji-rotator" type="button" aria-label="Pause emoji animation" title="Pause emoji animation" aria-pressed="false"><span aria-hidden="true">🏛️</span><span aria-hidden="true">📚</span><span aria-hidden="true">⚖️</span><span aria-hidden="true">🌙</span></button> Dave</h1>
+      <p class="home-bio">Hi, I’m Shriya, an Honors Political Science student at <a class="school-link" href="about.html?v=personal48">McMaster University</a> in Hamilton, Ontario. I’m drawn to constitutional law, government decision-making, and the impact of public policy on everyday life. My experience in canvassing, legislative research, and student leadership has given me the opportunity to put these interests into practice. I value lifelong learning and enjoy hearing different perspectives.</p>
+    </section>
+    <section class="home-section" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact <span class="little-emoji" aria-hidden="true">💌</span></h2>
+      <ul class="home-contact">
+        <li><a href="https://www.linkedin.com/in/shriyadave" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:shriyadave23@gmail.com">Email</a></li>
+        <li><a href="documents/Resume.pdf?v=personal44" target="_blank" rel="noopener">Resume</a></li>
+      </ul>
+    </section>
+    <nav class="home-section home-page-nav" aria-labelledby="explore-heading">
+      <h2 id="explore-heading">Explore <span class="little-emoji" aria-hidden="true">✨</span></h2>
+      <ul class="home-nav-list">
+        <li><a href="index.html?v=personal48" aria-current="page">Home</a></li>
+        <li><a href="about.html?v=personal48">About</a></li>
+        <li><a href="projects.html?v=personal48">Projects</a></li>
+        <li><a href="experience.html?v=personal48">Experience</a></li>
+        <li><a href="gallery.html?v=personal48">Gallery</a></li>
+        <li><a href="connect.html?v=personal48">Connect</a></li>
+      </ul>
+    </nav>
+  </div>
+</main>
+<footer><div class="section-shell footer-inner"><span>Shriya Dave · Career portfolio</span><a href="#main">Back to top</a></div></footer>
+
+<script src="emoji-motion.js" defer></script>
+<script src="portfolio-motion.js?v=personal44" defer></script>
+<script src="portfolio-transitions.js?v=personal44" defer></script>
+</body>
+</html>

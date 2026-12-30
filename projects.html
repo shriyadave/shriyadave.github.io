@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Explore academic research, legal analysis, and policy briefs by Shriya Dave.">
+<title>Research & Projects | Shriya Dave</title>
+<script>
+/* Prepare the arriving page before the first paint to prevent a flash. */
+try {
+  const key = 'portfolio-page-motion-v2', state = JSON.parse(sessionStorage.getItem(key) || 'null');
+  if (state) {
+    sessionStorage.removeItem(key);
+    const pageName = path => ((path.replace(/\/+$|\.html$/g, '').split('/').pop() || 'index') + '.html');
+    if (pageName(state.path) === pageName(location.pathname) && Date.now()-state.created < 12000 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('page-arriving');
+      if (state.back) document.documentElement.classList.add('page-motion-back');
+    }
+  }
+} catch {}
+</script>
+<script src="theme.js?v=personal44"></script>
+<link rel="stylesheet" href="portfolio.css?v=personal44">
+<link rel="stylesheet" href="shriya-personal-40.css">
+</head>
+<body class="portfolio-page page-projects">
+<a href="#main" class="skip">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html?v=personal48" aria-label="Shriya Dave home">Shriya<span>.</span></a>
+    <nav id="navigation" aria-label="Main navigation"><a href="index.html?v=personal48">Home</a><a href="about.html?v=personal48">About</a><a href="projects.html?v=personal48" aria-current="page">Projects</a><a href="experience.html?v=personal48">Experience</a><a href="gallery.html?v=personal48">Gallery</a><a href="connect.html?v=personal48" class="nav-cta">Connect</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span aria-hidden="true">☾</span></button>
+  </div>
+</header>
+<main id="main">
+<section id="projects" class="projects-section"><div class="section-shell section-block">
+  <div class="section-title"><div><h2 role="heading" aria-level="1">Research &amp; projects</h2></div><p>This collection includes my academic research, legal analysis, and policy briefs. Select a project to read the full document or view the slideshow.</p></div>
+  <div class="filter-bar" role="group" aria-label="Filter projects"><button class="filter active" type="button" data-filter="all" aria-pressed="true">All projects</button><button class="filter" type="button" data-filter="legal" aria-pressed="false">Legal studies</button><button class="filter" type="button" data-filter="policy" aria-pressed="false">Public policy</button><button class="filter" type="button" data-filter="international" aria-pressed="false">International affairs</button></div>
+  <p class="project-results" id="project-results" aria-live="polite">6 projects</p>
+  <div class="project-grid">
+    <article class="project featured" data-category="legal policy" data-document="clinical-trials-presentation" id="clinical-trials-presentation" data-slideshow><div class="project-visual"><img class="project-cover" src="assets/project-covers/clinical-cover.webp" alt="" loading="eager" fetchpriority="high" decoding="async" width="793" height="992"></div><div class="project-top"><span class="category">Group research</span><span class="project-mark" aria-hidden="true">§</span></div><h3><a class="project-title-link" href="documents/slides/clinical-trials/slide-1.webp" data-open-slideshow aria-haspopup="dialog">Clinical trials, patient autonomy &amp; constitutional rights</a></h3><p class="project-description">Our group examined clinical trial regulation, informed consent, and patient autonomy under section 7 of the Canadian Charter. Using a hypothetical constitutional challenge, we explored access to experimental treatment. I facilitated the class breakout discussion. Contributors: Shriya, Bhavika, Menna, Viona, and Wardah.</p><a class="document-link" href="documents/slides/clinical-trials/slide-1.webp" data-open-slideshow aria-haspopup="dialog">View slideshow</a></article>
+    <article class="project" data-category="legal" data-document="morgentaler-case-brief" id="morgentaler-case-brief"><div class="project-visual"><img class="project-cover" src="assets/project-covers/courtroom-mono.webp" alt="" loading="lazy" decoding="async" width="744" height="488"></div><div class="project-top"><span class="category">Case brief</span><span class="project-mark" aria-hidden="true">§</span></div><h3><a class="project-title-link" data-open-document="morgentaler-case-brief" href="documents/morgentaler-case-brief.pdf">R. v. Morgentaler (1988)</a></h3><p class="project-description">I prepared a case brief on R. v. Morgentaler (1988), analyzing the Supreme Court of Canada’s ruling on abortion law under section 7 of the Charter. I examined the parties’ arguments, bodily autonomy, and access to health care. This strengthened my legal research and case analysis skills.</p><a class="document-link" href="documents/morgentaler-case-brief.pdf" data-open-document="morgentaler-case-brief">View PDF</a></article>
+    <article class="project" data-category="policy" data-document="bill-c39-policy-brief" id="bill-c39-policy-brief"><div class="project-visual"><img class="project-cover" src="assets/project-covers/legislature-mono.webp" alt="" loading="lazy" decoding="async" width="744" height="488"></div><div class="project-top"><span class="category">Policy brief · McMaster Young Liberals</span><span class="project-mark" aria-hidden="true">¶</span></div><h3><a class="project-title-link" data-open-document="bill-c39-policy-brief" href="documents/bill-c39-policy-brief.pdf">Bill C-39: Building Canada Strong Act</a></h3><p class="project-description">With the McMaster Young Liberals, I developed an educational policy brief on Bill C-39. I analyzed infrastructure approvals, regulatory changes, and federal labor law. I also presented competing perspectives on environmental oversight, ministerial discretion, and Indigenous consultation.</p><a class="document-link" href="documents/bill-c39-policy-brief.pdf" data-open-document="bill-c39-policy-brief">View PDF</a></article>
+    <article class="project" data-category="policy international" data-document="global-mental-health-policy-brief" id="global-mental-health-policy-brief"><div class="project-visual"><img class="project-cover" src="assets/project-covers/mental-health-cover.webp" alt="" loading="lazy" decoding="async" width="793" height="992"></div><div class="project-top"><span class="category">Policy brief · The Borgen Project</span><span class="project-mark" aria-hidden="true">✎</span></div><h3><a class="project-title-link" data-open-document="global-mental-health-policy-brief" href="documents/global-mental-health-policy-brief.pdf">Global mental health &amp; policy advocacy</a></h3><p class="project-description">Drawing on my Borgen Project internship, I developed a policy brief on expanding global mental health services through Official Development Assistance (ODA). I identified funding and access barriers and recommended integrating mental health into primary care, expanding community-based services, and training local health workers.</p><a class="document-link" href="documents/global-mental-health-policy-brief.pdf" data-open-document="global-mental-health-policy-brief">View PDF</a></article>
+    <article class="project" data-category="international" data-document="un-peacekeeping-sovereignty" id="un-peacekeeping-sovereignty"><div class="project-visual"><img class="project-cover" src="assets/project-covers/un-congo-mono.webp" alt="" loading="lazy" decoding="async" width="960" height="740"></div><div class="project-top"><span class="category">Research project</span><span class="project-mark" aria-hidden="true">◎</span></div><h3><a class="project-title-link" data-open-document="un-peacekeeping-sovereignty" href="documents/un-peacekeeping-sovereignty.pdf">UN peacekeeping &amp; sovereignty</a></h3><p class="project-description">I researched the United Nations Operation in the Congo (ONUC) and its impact on Congolese sovereignty. My research assessed the tension between UN intervention and domestic political autonomy, strengthening my understanding of international relations and research design.</p><a class="document-link" href="documents/un-peacekeeping-sovereignty.pdf" data-open-document="un-peacekeeping-sovereignty">View PDF</a></article>
+    <article class="project" data-category="international" data-document="cambodian-genocide-case-study" id="cambodian-genocide-case-study"><div class="project-visual"><img class="project-cover" src="assets/project-covers/remembrance-mono.webp" alt="" loading="lazy" decoding="async" width="744" height="488"></div><div class="project-top"><span class="category">Case study</span><span class="project-mark" aria-hidden="true">◎</span></div><h3><a class="project-title-link" data-open-document="cambodian-genocide-case-study" href="documents/cambodian-genocide-case-study.pdf">The Cambodian genocide</a></h3><p class="project-description">I completed a case study on the Cambodian genocide, examining its historical and political context, the conditions that enabled mass violence, and its lasting effects on communities. The research strengthened my ability to evaluate historical evidence and analyze human rights and accountability.</p><a class="document-link" href="documents/cambodian-genocide-case-study.pdf" data-open-document="cambodian-genocide-case-study">View PDF</a></article>
+  </div>
+</div></section>
+</main>
+<footer><div class="section-shell footer-inner"><a href="index.html?v=personal48" class="footer-brand">Shriya Dave</a><span>McMaster University · Hamilton, ON</span><a href="#main">Back to top</a></div></footer>
+<dialog id="photo-dialog" aria-label="Photo viewer"><div class="dialog-content"><button class="close-dialog" type="button" aria-label="Close photo viewer">×</button><div class="dialog-toolbar"><button class="gallery-prev" type="button" aria-label="Previous photo">‹</button><span id="dialog-image-window" class="dialog-image-window"><img id="dialog-img" alt=""></span><button class="gallery-next" type="button" aria-label="Next photo">›</button></div><p id="dialog-caption"></p></div></dialog>
+<dialog id="document-dialog" class="document-dialog" aria-labelledby="document-title">
+  <div class="document-viewer">
+    <header class="document-header">
+      <div class="document-heading"><p class="minor">Project document</p><h2 id="document-title">Project PDF</h2></div>
+      <div class="document-actions">
+        <a id="document-original" class="viewer-button" href="#" target="_blank" rel="noopener">Open original PDF</a>
+        <a id="document-download" class="viewer-button primary" href="#" download>Download PDF</a>
+        <button type="button" id="document-close" class="viewer-close" aria-label="Close PDF viewer">×</button>
+      </div>
+    </header>
+    <div class="document-controls" role="group" aria-label="Document controls">
+      <div class="document-reader-info"><strong id="document-count"></strong><span>Scroll to read the full document</span></div>
+      <label class="document-zoom" for="document-zoom">Zoom <select id="document-zoom"><option value="100">Fit width</option><option value="125">125%</option><option value="150">150%</option><option value="200">200%</option></select></label>
+    </div>
+    <div id="document-page-scroll" class="document-page-scroll" tabindex="0" aria-label="Scroll through the PDF">
+      <div id="document-pages" class="document-pages" role="list" aria-label="Document pages"></div>
+    </div>
+  </div>
+</dialog>
+<dialog id="slideshow-dialog" class="document-dialog slideshow-dialog" aria-labelledby="slideshow-title">
+  <div class="document-viewer">
+    <header class="document-header">
+      <div class="document-heading"><p class="minor">Group research slideshow</p><h2 id="slideshow-title">Clinical trials, patient autonomy &amp; constitutional rights</h2></div>
+      <button type="button" id="slideshow-close" class="viewer-close" aria-label="Close slideshow">×</button>
+    </header>
+    <div class="slideshow-frame-wrap">
+      <img id="slideshow-image" alt="" width="1920" height="1080">
+    </div>
+    <div class="slideshow-controls" role="group" aria-label="Slide navigation">
+      <button type="button" id="slideshow-prev" class="viewer-button">Previous</button>
+      <output id="slideshow-count" aria-live="polite">Slide 1 of 25</output>
+      <button type="button" id="slideshow-next" class="viewer-button primary">Next</button>
+    </div>
+  </div>
+</dialog>
+<script src="documents/manifest.js" defer></script>
+<script src="script.js" defer></script>
+<script src="portfolio-interaction.js?v=personal44" defer></script>
+<script src="portfolio-motion.js?v=personal44" defer></script>
+<script src="portfolio-transitions.js?v=personal44" defer></script>
+</body>
+</html>

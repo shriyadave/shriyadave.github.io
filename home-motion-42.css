@@ -1,0 +1,7 @@
+/* Four emojis, one second apiece, while preserving the pause and
+   reduced-motion controls on the original animation. */
+.emoji-rotator span{animation-duration:4s}
+.emoji-rotator span:nth-child(1){animation-delay:0s}
+.emoji-rotator span:nth-child(2){animation-delay:-3s}
+.emoji-rotator span:nth-child(3){animation-delay:-2s}
+.emoji-rotator span:nth-child(4){animation-delay:-1s}

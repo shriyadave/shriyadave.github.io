@@ -1,0 +1,19 @@
+/* Preserve the site's minimal design while grouping roles by type. */
+.page-experience .experience-layout.organized-experience{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:start;
+  gap:clamp(26px,4vw,38px);
+}
+.page-experience .experience-lane{min-width:0}
+.page-experience .experience-lane>h3{min-height:43px}
+.page-experience .experience .role-description{padding-right:8px}
+@media(max-width:740px){
+  .page-experience .experience-layout.organized-experience{
+    grid-template-columns:minmax(0,1fr);
+    gap:36px;
+  }
+  .page-experience .experience-lane>h3{min-height:0}
+}
+.page-experience .experience-lane:first-child>h3,
+.page-experience .experience-lane:first-child .experience{border-color:var(--line)}
